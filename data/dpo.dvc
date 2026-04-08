@@ -1,0 +1,6 @@
+outs:
+- md5: 73fed8a87d42b7a0961ce828a9f9188a.dir
+  size: 1358703
+  nfiles: 1
+  hash: md5
+  path: dpo

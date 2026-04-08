@@ -1,0 +1,17 @@
+INVOICE: INV-45551
+Date: 2022-03-17
+Vendor: Swift Courier Services
+Contact Person: Mary Smith
+Email: mary.smith@testmail.org
+Phone: +60-628-4148
+Payment Info (IBAN): IN61APEX79764124411
+
+-----------------------------------------
+Items:
+- Consulting Fees: 8 x 804.59 = 6436.72
+- Software License: 8 x 795.47 = 6363.76
+- Consulting Fees: 3 x 830.18 = 2490.54
+- Shipping Fee: 8 x 1877.32 = 15018.56
+- Hardware Parts: 1 x 1900.59 = 1900.59
+-----------------------------------------
+TOTAL: JPY 32210.17

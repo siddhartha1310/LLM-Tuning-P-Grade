@@ -1,0 +1,13 @@
+INVOICE: INV-51476
+Date: 2020-11-21
+Vendor: Starlight Logistics
+Contact Person: Robert Jones
+Email: robert.jones@example.com
+Phone: +68-521-6580
+Payment Info (IBAN): IN52APEX88332041010
+
+-----------------------------------------
+Items:
+- Software License: 4 x 820.07 = 3280.28
+-----------------------------------------
+TOTAL: USD 3280.28

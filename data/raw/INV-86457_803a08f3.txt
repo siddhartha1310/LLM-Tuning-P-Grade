@@ -1,0 +1,17 @@
+INVOICE: INV-86457
+Date: 2021-07-06
+Vendor: Apex Manufacturing
+Contact Person: Robert Jones
+Email: robert.jones@testmail.org
+Phone: +56-727-1344
+Payment Info (IBAN): IN23APEX51577321701
+
+-----------------------------------------
+Items:
+- Hardware Parts: 4 x 1985.37 = 7941.48
+- Graphic Design: 10 x 165.62 = 1656.2
+- Consulting Fees: 8 x 65.86 = 526.88
+- Shipping Fee: 7 x 1945.57 = 13618.99
+- Office Rent: 1 x 235.03 = 235.03
+-----------------------------------------
+TOTAL: INR 23978.58

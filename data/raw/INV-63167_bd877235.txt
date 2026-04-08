@@ -1,0 +1,14 @@
+INVOICE: INV-63167
+Date: 2024-12-22
+Vendor: Nexus Engineering
+Contact Person: John Williams
+Email: john.williams@example.com
+Phone: +8-622-5496
+Payment Info (IBAN): IN12APEX58524512685
+
+-----------------------------------------
+Items:
+- Training Workshop: 6 x 467.65 = 2805.9
+- Subscription Service: 7 x 1809.42 = 12665.94
+-----------------------------------------
+TOTAL: INR 15471.84

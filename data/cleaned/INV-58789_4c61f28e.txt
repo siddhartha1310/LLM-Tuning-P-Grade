@@ -1,0 +1,17 @@
+INVOICE: INV-58789
+Date: 2021-10-23
+Vendor: Blue Horizon Media
+Contact Person: <REDACTED>
+Email: <REDACTED>
+Phone: <REDACTED>
+Payment Info (IBAN): <REDACTED>
+
+-----------------------------------------
+Items:
+- Maintenance: 8 x 1569.8 = 12558.4
+- Software License: 10 x 558.34 = 5583.4
+- Marketing Campaign: 2 x 121.34 = 242.68
+- Hardware Parts: 7 x 1280.96 = 8966.72
+- Shipping Fee: 5 x 543.72 = 2718.6
+-----------------------------------------
+TOTAL: GBP 30069.8

@@ -1,0 +1,14 @@
+INVOICE: INV-17893
+Date: 2020-02-13
+Vendor: Swift Courier Services
+Contact Person: Mary Miller
+Email: mary.miller@invoice.net
+Phone: +61-558-1994
+Payment Info (IBAN): IN48APEX69492972012
+
+-----------------------------------------
+Items:
+- Shipping Fee: 10 x 335.68 = 3356.8
+- Marketing Campaign: 2 x 1387.92 = 2775.84
+-----------------------------------------
+TOTAL: GBP 6132.64

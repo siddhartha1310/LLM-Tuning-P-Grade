@@ -1,0 +1,13 @@
+INVOICE: INV-82371
+Date: 2025-02-19
+Vendor: Riverside Consulting
+Contact Person: <REDACTED>
+Email: <REDACTED>
+Phone: <REDACTED>
+Payment Info (IBAN): <REDACTED>
+
+-----------------------------------------
+Items:
+- Software License: 4 x 379.1 = 1516.4
+-----------------------------------------
+TOTAL: USD 1516.4

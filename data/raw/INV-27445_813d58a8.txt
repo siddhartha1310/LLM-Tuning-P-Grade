@@ -1,0 +1,16 @@
+INVOICE: INV-27445
+Date: 2020-07-15
+Vendor: Eco-Friendly Pack
+Contact Person: Robert Davis
+Email: robert.davis@invoice.net
+Phone: +38-689-6709
+Payment Info (IBAN): IN73APEX63790120389
+
+-----------------------------------------
+Items:
+- Subscription Service: 7 x 1352.5 = 9467.5
+- Subscription Service: 10 x 801.21 = 8012.1
+- Maintenance: 3 x 528.27 = 1584.81
+- Hardware Parts: 4 x 1978.49 = 7913.96
+-----------------------------------------
+TOTAL: JPY 26978.37

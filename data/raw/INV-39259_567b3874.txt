@@ -1,0 +1,13 @@
+INVOICE: INV-39259
+Date: 2023-12-03
+Vendor: Pinnacle Supplies
+Contact Person: John Brown
+Email: john.brown@invoice.net
+Phone: +32-405-9225
+Payment Info (IBAN): IN18APEX72759899021
+
+-----------------------------------------
+Items:
+- Office Rent: 7 x 1859.93 = 13019.51
+-----------------------------------------
+TOTAL: JPY 13019.51

@@ -1,0 +1,13 @@
+INVOICE: INV-52619
+Date: 2021-06-25
+Vendor: Blue Horizon Media
+Contact Person: Jennifer Brown
+Email: jennifer.brown@corp.local
+Phone: +94-624-6474
+Payment Info (IBAN): IN30APEX14844615887
+
+-----------------------------------------
+Items:
+- Graphic Design: 9 x 1771.6 = 15944.4
+-----------------------------------------
+TOTAL: INR 15944.4

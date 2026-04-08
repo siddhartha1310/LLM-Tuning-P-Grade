@@ -1,0 +1,6 @@
+outs:
+- md5: bae1478e832443e3b78e9b1359693862.dir
+  size: 3093553
+  nfiles: 2
+  hash: md5
+  path: sft

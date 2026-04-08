@@ -1,0 +1,17 @@
+INVOICE: INV-25722
+Date: 2020-10-09
+Vendor: Apex Manufacturing
+Contact Person: <REDACTED>
+Email: <REDACTED>
+Phone: <REDACTED>
+Payment Info (IBAN): <REDACTED>
+
+-----------------------------------------
+Items:
+- Training Workshop: 10 x 643.19 = 6431.9
+- Training Workshop: 8 x 516.34 = 4130.72
+- Training Workshop: 1 x 1169.55 = 1169.55
+- Consulting Fees: 1 x 1202.15 = 1202.15
+- Graphic Design: 4 x 1387.02 = 5548.08
+-----------------------------------------
+TOTAL: GBP 18482.4

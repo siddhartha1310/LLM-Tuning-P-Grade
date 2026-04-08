@@ -1,0 +1,13 @@
+INVOICE: INV-96902
+Date: 2021-02-04
+Vendor: Blue Horizon Media
+Contact Person: Jennifer Williams
+Email: jennifer.williams@corp.local
+Phone: +52-778-6745
+Payment Info (IBAN): IN72APEX87099751697
+
+-----------------------------------------
+Items:
+- Subscription Service: 2 x 1203.03 = 2406.06
+-----------------------------------------
+TOTAL: GBP 2406.06
