@@ -1,0 +1,1 @@
+[{"id": 999, "data": {"invoice_text": "MOCK INVOICE TEXT", "raw_model_output": "{\"vendor\": \"Bad\"}"}, "annotations": [{"result": [{"from_name": "correction", "to_name": "invoice", "type": "textarea", "value": {"text": ["{\"vendor\": \"Good\", \"total\": 100.0, \"currency\": \"USD\", \"line_items\": []}"]}}]}]}]

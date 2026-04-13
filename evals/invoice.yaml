@@ -1,0 +1,40 @@
+prompts:
+  - "Extract structured JSON from this invoice:\n{{invoice_text}}"
+
+providers:
+  - id: ollama:chat:invoice-extractor
+    config:
+      temperature: 0.0
+
+tests:
+  - vars:
+      invoice_text: "INVOICE: INV-1001\nDate: 2026-04-10\nVendor: Apex Solutions\nTotal: USD 1250.50\nLine Items:\n- Consulting: 1 x 1250.50"
+    assert:
+      - type: is-json
+      - type: python
+        value: file://../src/pydantic_check.py:check
+      - type: javascript
+        value: |
+          const data = JSON.parse(output);
+          return data.vendor === "Apex Solutions" && Math.abs(data.total - 1250.50) < 0.01;
+
+  - vars:
+      invoice_text: "INVOICE: INV-2002\nDate: 2026-05-15\nVendor: Global Tech\nTotal: INR 55000.00\nLine Items:\n- Hardware: 2 x 27500.00"
+    assert:
+      - type: is-json
+      - type: python
+        value: file://../src/pydantic_check.py:check
+      - type: javascript
+        value: |
+          const data = JSON.parse(output);
+          const totalVal = parseFloat(data.total);
+          return data.invoice_id === "INV-2002" && Math.abs(totalVal - 55000) < 0.1 && data.line_items.length > 0;
+
+  - vars:
+      invoice_text: "OCR ERROR: IVN-3003 (should be INV-3003)\nDate: 26/04/10\nVendr: Riverside\nTotl: 100.00 USD\nItems:\n- Fee: 1 x 100.00"
+    assert:
+      - type: is-json
+      - type: python
+        value: file://../src/pydantic_check.py:check
+      - type: javascript
+        value: output.includes("Riverside") && output.includes("100")

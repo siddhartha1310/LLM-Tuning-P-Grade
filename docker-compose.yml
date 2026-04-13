@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  invoice-api:
+    build: .
+    image: invoice-extractor-api:latest
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_NAME=invoice-extractor
+      - OLLAMA_HOST=http://host.docker.internal:11434
+      - LANGFUSE_PUBLIC_KEY=pk-lf-public
+      - LANGFUSE_SECRET_KEY=sk-lf-secret
+      - LANGFUSE_HOST=http://langfuse:3000
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      - langfuse
+    networks:
+      - invoice-net
+
+  langfuse:
+    image: langfuse/langfuse:latest
+    ports:
+      - "3000:3000"
+    environment:
+      - DATABASE_URL=postgresql://postgres:postgres@langfuse-db:5432/postgres
+      - NEXTAUTH_SECRET=secret
+      - NEXTAUTH_URL=http://localhost:3000
+      - LANGFUSE_INIT_PROJECT_ID=invoice-tuning
+      - LANGFUSE_INIT_PROJECT_NAME=Invoice Extraction
+      - LANGFUSE_INIT_ORG_ID=org-123
+      - LANGFUSE_INIT_API_KEY_PUBLIC=pk-lf-public
+      - LANGFUSE_INIT_API_KEY_SECRET=sk-lf-secret
+    depends_on:
+      - langfuse-db
+    networks:
+      - invoice-net
+
+  langfuse-db:
+    image: postgres:16
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=postgres
+    volumes:
+      - langfuse_db:/var/lib/postgresql/data
+    networks:
+      - invoice-net
+
+  labelstudio:
+    image: heartexlabs/label-studio:latest
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data/hitl:/label-studio/data
+    networks:
+      - invoice-net
+
+networks:
+  invoice-net:
+    driver: bridge
+
+volumes:
+  langfuse_db:

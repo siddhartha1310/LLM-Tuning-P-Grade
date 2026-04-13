@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.venv/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+.tox/
+.nox/
+.hypothesis/
+.idea/
+.vscode/
+
+# DVC
+.dvc/tmp/
+.dvc/cache/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Project-specific exclusions
+drift_report.html
+invoice-extractor-Q4_K_M.gguf
+
+# Gemini CLI / AI framework (as requested)
+GEMINI.md
+MEMORY.md
+SKILLS/
+docs/
